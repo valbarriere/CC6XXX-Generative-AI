@@ -16,6 +16,7 @@ This is the repository of a future Generative AI class from the DCC - Uchile.
   * Tutorial TBA 
 * Large Multimodal Models [Slides](https://github.com/valbarriere/CC6XXX-Generative-AI/blob/main/Slides_es/Multimodal_LLM.pdf)
   * Tutorial [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](http://colab.research.google.com/github/valbarriere/CC6XXX-Generative-AI/blob/main/Labs/Lab5_lmm_final.ipynb)
+  * Tutorial 2026, models that see: image token cost and where VLMs fail [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](http://colab.research.google.com/github/valbarriere/CC6XXX-Generative-AI/blob/main/Labs/lab_multimodal_v2.ipynb)
 * Audio Models [Slides](https://github.com/valbarriere/CC6XXX-Generative-AI/blob/main/Slides_es/Audio_models.pdf)
   * Tutorial 1 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](http://colab.research.google.com/github/valbarriere/CC6XXX-Generative-AI/blob/main/Labs/Lab6-1_AudioProcessing_students.ipynb) 
   * Tutorial 2 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](http://colab.research.google.com/github/valbarriere/CC6XXX-Generative-AI/blob/main/Labs/Lab6-2_AudioClassification_students.ipynb) 
